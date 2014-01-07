@@ -1,1 +1,0 @@
-Welcome to the masterwork-dwarf-fortress studded with patches wiki!
