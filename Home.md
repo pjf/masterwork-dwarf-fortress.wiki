@@ -1,1 +1,1 @@
-Welcome to the masterwork-dwarf-fortress wiki!
+Welcome to the masterwork-dwarf-fortress studded with patches wiki!
