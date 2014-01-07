@@ -2,6 +2,12 @@ A Let's Play of Orc Fortress (rebalanced).
 
 You should feel free to edit this page *however you like*.  Add new pages, and be bold with your edits!
 
+# Story
+
+* [A home in the wilderness](http://www.bay12forums.com/smf/index.php?topic=135244.msg4890100#msg4890100)
+* [A matter of trade](http://www.bay12forums.com/smf/index.php?topic=135244.msg4890654#msg4890654)
+* [The fickleness of Warlocks](http://www.bay12forums.com/smf/index.php?topic=135244.msg4892988#msg4892988)
+
 # Orcs
 
 *Starting seven:*
