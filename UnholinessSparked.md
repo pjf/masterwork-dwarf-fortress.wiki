@@ -25,7 +25,17 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 * [[Talthra]] (MuDD, spearorc)
 * [[Jaxy]] (Jaxy15, Bowsnaga)
 * [[Gief]] (Vabalokis, swordorc)
-* (Undecided)
+* (Urb, Lumberjack and woodcrafter)
+
+* Autumn 101:
+
+* (Agrat, Orc)
+* (Buur, Dreamwalker)
+* (Gluuk, Swordorc)
+* [[GnarFengYur]] "Immoralwood" (Uruk and carpenter)
+* (Krimbur, Axeorc)
+* (Malatug, outdoors-snaga: knife, bow, trapper, etc)
+* (Uduruk, tradeorc)
 
 *Waitlist:*
 
