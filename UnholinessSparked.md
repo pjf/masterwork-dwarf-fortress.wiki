@@ -4,10 +4,30 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 
 # Orcs
 
-* Mahgell
-* Theog
-* CptCrunchy
-* Vyctryx
-* Tarkuul
-* Tarrlox (McTeellox's Orcish name)
-* Sage Ethereal
+*Starting seven:*
+
+* [[Mahgell]] (Miner, Bowsnaga)
+* [[Theog]] (Theosophocles, Hunter/Spearorc)
+* [[CptCrunchy]] (Scribe, Bowsnaga)
+* [[Vyctryx]] (Warchief, Olog)
+* [[Tarkuul]] (someone12345, Tribal Crafter, snaga)
+* [[Tarrlox]] (McTeellox, Leader and Dreamwalker)
+* [[SageEthereal]] (Doctor, Dreamwalker)
+
+*Summer, 101:*
+
+* [[Talthra]] (MuDD, spearorc)
+* [[Jaxy]] (Jaxy15, Bowsnaga)
+* [[Gief]] (Vabalokis, swordorc)
+* (Undecided)
+
+*Waitlist:*
+
+* Mosey (ThePirate, Raider)
+* 神風1231 (animal trainer, any)
+* GnarFengYur (military)
+
+# Enemies
+
+* [[Meph]], dwarven general
+* Zlurker, undecided
