@@ -34,14 +34,13 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 * (Agrat, FarmOrc)
 * (Buur, Dreamwalker)
 * (Gluuk, Swordorc)
-* (Krimbur, Axeorc)
+* [[Kamikaze]] (神風1231, Axeorc, Animal trainer)
 * (Malatug, outdoors-snaga: knife, bow, trapper, etc)
 * (Uduruk, tradeorc)
 
 # Waitlist
 
 * Mosey (ThePirate, Raider)
-* 神風1231 (animal trainer, any)
 
 # Enemies
 
