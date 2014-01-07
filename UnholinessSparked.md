@@ -10,7 +10,7 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 
 # Orcs
 
-*Starting seven:*
+## Starting seven
 
 * [[Mahgell]] (Miner, Bowsnaga)
 * [[Theog]] (Theosophocles, Hunter/Spearorc)
@@ -20,28 +20,27 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 * [[Tarrlox]] (McTeellox, Leader and Dreamwalker)
 * [[SageEthereal]] (Doctor, Dreamwalker)
 
-*Summer, 101:*
+## Summer, 101:
 
 * [[Talthra]] (MuDD, spearorc)
 * [[Jaxy]] (Jaxy15, Bowsnaga)
 * [[Gief]] (Vabalokis, swordorc)
 * (Urb, Lumberjack and woodcrafter)
 
-* Autumn 101:
+## Autumn, 101
 
-* (Agrat, Orc)
+* [[GnarFengYur]] "Immoralwood" (Uruk and carpenter)
+* (Agrat, FarmOrc)
 * (Buur, Dreamwalker)
 * (Gluuk, Swordorc)
-* [[GnarFengYur]] "Immoralwood" (Uruk and carpenter)
 * (Krimbur, Axeorc)
 * (Malatug, outdoors-snaga: knife, bow, trapper, etc)
 * (Uduruk, tradeorc)
 
-*Waitlist:*
+# Waitlist
 
 * Mosey (ThePirate, Raider)
 * 神風1231 (animal trainer, any)
-* GnarFengYur (military)
 
 # Enemies
 
