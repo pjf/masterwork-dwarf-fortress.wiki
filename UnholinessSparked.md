@@ -42,6 +42,7 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 
 * Mosey (ThePirate, Raider)
 * LonelyZues (Dreamwalker)
+* Hostergaard (any)
 
 # Enemies
 
