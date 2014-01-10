@@ -75,7 +75,6 @@ effects.
 
 ## Dreamwalker's Workshops
 
-
 [[screenshots/totempole.png]]
 
 There are five magical workshops:  The first is the totem pole, which is
@@ -144,99 +143,94 @@ particularly safe to fire into a melee with friendly forces.
 
 ## Appendix: Spell Effects
 
-<table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" width="100%" height="82">
+<table>
   <tr>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px"></td>
-    <td width="21%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
-    Unique - Learn from Codex</td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
-    Open - Learn from Mojo</td>
-    <td width="19%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
-    Enchanted Arms & Armor</td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
-    Enchanted Ammo</td>
+    <th>Caste</th>
+    <th>Unique - Learn from Codex</th>
+    <th>Open - Learn from Mojo</th>
+    <th>Enchanted Arms & Armor</th>
+    <th>Enchanted Ammo</th>
   </tr>
   <tr>
-    <td width="20%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
-    Sorcerer<br>
+    <td>Sorcerer<br>
     Arcane<br>
     Close range destruction</td>
-    <td width="21%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Rite of Pain<br>
     Bone Armor<br>
     Decay<br>
     Oblivion's Embrace</td>
-    <td width="20%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Disabling Hex<br>
     Crushing Grip<br>
     *<span style="background-color: #000000">Consume Souls</span>*</td>
-    <td width="19%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Witchknight's Sigil (sword)<br>
     Barrowdraugr (dreamcatcher)</td>
-    <td width="20%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Wraithbinding (blade shard)<br>
     Agony (blade shard)</td>
   </tr>
   <tr>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Druid<br>
     Nature<br>
     Debuffs enemies</td>
-    <td width="21%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Sap Strength<br>
     Sticking Clay (m/e)<br>
     Suffocate</td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Fairyfire<br>
     Hibernate<br>
     Cloud of Wasps (m/e)</td>
-    <td width="19%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Grappling Ivy (ivywhip)<br>
     Regeneration* (dreamcatcher)</td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Wasp Hive (magic missile)<br>
     Polymorph (magic missile) <br>
     Poison Ivy (magic missile) </td>
   </tr>
   <tr>
-    <td width="20%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Frostskald<br>
     Storms<br>
     Damage, shock, frostbite</td>
-    <td width="21%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Driving Hail (m/e)<br>
     Flash Freeze(m/e)<br>
     Drench(m/e)<br>
     Cone of Cold(m/e)</td>
-    <td width="20%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Icebolt (m/e)<br>
     Static Discharge (m/e)<br>
     Chill blood</td>
-    <td width="19%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Thunderstorm (staff)<br>
     Blizzard (dreamcatcher)</td>
-    <td width="20%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Arctic Gale (magic missile)<br>
     Chainlightning (magic missile)</td>
   </tr>
   <tr>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Oracle<br>
     Sun & Stars<br>
     Buffs and moderate damage</td>
-    <td width="21%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Solar Flare <br>
     Prophesy<br>
     Meteorstorm (m/e)</td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Tarot*<br>
     Starlight Cloak*<br>
     Warming Rays**<span style="background-color: #000000"><br>
     Astral Vortex</span>*</td>
-    <td width="19%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Bloodcurse (kris)<br>
     Lunacy (dreamcatcher)</td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Nova (blade shard)<br>
     Apocolypse (blade shard)</td>
   </tr>
@@ -562,68 +556,68 @@ Warriors' Enchantments
 
 <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" width="100%" height="82">
   <tr>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px"></td>
-    <td width="21%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td></td>
+    <td>
     Consumable</td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Voodoo / Wardrums</td>
-    <td width="19%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Enchanted Arms & Armor</td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Enchanted Ammo</td>
   </tr>
   <tr>
-    <td width="20%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Warriors' Society Meadhall</td>
-    <td width="21%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Sharkey's firewater +str +end -agi<br>
     Black draught (+recuperation)</td>
-    <td width="20%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px"></td>
-    <td width="19%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td></td>
+    <td>
     Berzerkers' mask (likes fighting)<br>
     Opaque mask (fearless)<br>
     Champions' mask (kin. sense)</td>
-    <td width="20%" height="18" style="font-family: Knights Quest; color: #FFF; font-size: 18px"></td>
+    <td></td>
   </tr>
   <tr>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Fletchery</td>
-    <td width="21%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px"></td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px"></td>
-    <td width="19%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px"></td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>
     Fire arrows<br>
     Elven ice arrows<br>
     Drowen blood arrows</td>
   </tr>
   <tr>
-    <td width="20%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Heavy Weapons Armory</td>
-    <td width="21%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     </td>
-    <td width="20%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     </td>
-    <td width="19%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Flamethrowing Cannon<br>
     Experimental Warp Musket<br>
     Sapper's Bomb-satchel</td>
-    <td width="20%" height="21" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Magma-filled grenades<br>
     Steam-filled grenades</td>
   </tr>
   <tr>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Totem Pole</td>
-    <td width="21%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     </td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     Pain resistance voodoo<br>
     War drums' speed cadence<br>
     Battle horns' clarion call<br>
     Bagpipes' fearless wail</td>
-    <td width="19%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px">
+    <td>
     </td>
-    <td width="20%" height="20" style="font-family: Knights Quest; color: #FFF; font-size: 18px"></td>
+    <td></td>
   </tr>
   </table>
 
