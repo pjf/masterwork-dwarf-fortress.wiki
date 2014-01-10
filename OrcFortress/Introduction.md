@@ -1,4 +1,4 @@
-[[Masterwork orc fortress.png]]
+[[logos/Masterwork orc fortress.png]]
 
 `[PREFSTRING: tribal heritage]`
 `[PREFSTRING: dedication to vengeance]`
