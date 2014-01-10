@@ -61,7 +61,7 @@ If you wish to play Masterwork in the same repository as you do development, it'
 
 ```
 $ git checkout gold             # Or beta, or wherever you wish to branch from.
-$ git checkout --track -b play  # Here's our local branch we wish to play on.
+$ git checkout --track -b play  # 'play is our local branch we wish to play on.
 
 # Edit/move/whatever your customisations. I usually run the Settings
 # GUI at this point, adjust worldgen params, etc.
