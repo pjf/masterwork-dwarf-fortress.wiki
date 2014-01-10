@@ -1,4 +1,12 @@
-## Getting Started
+<!-- --- title: Studded With Patches Contributor's Guide -->
+
+## Reporting bugs
+
+Please report bugs in the
+[issues tracker](https://github.com/pjf/masterwork-dwarf-fortress/issues).
+Please try to be as specific as possible.
+
+## Getting Started with SWP and git
 
 1. [Set up git](https://help.github.com/articles/set-up-git)
 2. [Fork this repo](https://github.com/pjf/masterwork-dwarf-fortress/fork) and then clone it to your local machine.
