@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Orc Fortress
 
 For many years, the dominion of the Orcs was complete, and none of the
