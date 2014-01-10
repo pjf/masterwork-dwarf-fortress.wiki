@@ -1,9 +1,10 @@
 ## Forged Weapons
 
-**Forge:** There are lots of ways to get weapons in Orc Fortress, but having a good smith work a forge will never be obsolete. 
-The standard selection of weapons is somewhat different than in a Dwarven 
-settlement. These same weapon types can be made at the Factory too, in 
-efficient batch production but with less materials options.
+There are lots of ways to get weapons in Orc Fortress, but having a good smith
+work a forge will never be obsolete.  The standard selection of weapons is
+somewhat different than in a Dwarven settlement. These same weapon types can be
+made at the Factory too, in efficient batch production but with less materials
+options.
 
 * *Scimitar:*  The standard orcish sword and a fine slashing weapon, larger than a dwarvish short sword but still wieldable in one hand by any orc.
 
