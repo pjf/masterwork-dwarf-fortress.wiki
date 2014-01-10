@@ -28,6 +28,33 @@ right place. However we do encourage you to commit early and often;
 little commits each making a set of related changes are easier to manage
 than larger commits which may involve changing different features.
 
+### Keeping up to date
+
+By default, your local repository won't update when changes are made in the main SWP repository. It would be terrible if you were working on something and the files changed beneath you!
+
+Instead, you can choose when to integrate upstream files when it pleases you.  The first step is to configure a remote that points to the main SWP repository. This only needs be done once:
+
+```
+$ git remote add pjf git@github.com:pjf/masterwork-dwarf-fortress.git
+```
+
+It's now possible to merge those changes into your own repo. Usually you'll want to merge your gold branch:
+
+```
+$ git fetch pjf        # Make sure you have all the remote changes
+
+# Then, for each branch you wish to merge:
+
+$ git checkout gold    # This puts you on your local gold branch
+$ git merge pjf/gold   # This merges pjf's gold branch into yours
+```
+
+Commonly the `gold` branch is where most work is based, but you may also have reason to merge other branches if needed.
+
+If you merge a branch by accident (it happens!) you can reset your branch to where it was before the merge with `git reset --merge ORIG_HEAD`.
+
+Once you've updated your local files, you can send those changes back to github with `git push`.
+
 ## Playing in your repository
 
 If you wish to play Masterwork in the same repository as you do development, it's best to have a dedicated play branch:
