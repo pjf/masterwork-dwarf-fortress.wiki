@@ -1,7 +1,3 @@
-[[_TOC_]]
-
-# Orc Fortress
-
 For many years, the dominion of the Orcs was complete, and none of the
 so-called "civilizations" would dare violate the eternal hunting grounds.   Our
 fathers' fathers culled the elves in primeval forests as a jaguar stalks its
