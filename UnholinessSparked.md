@@ -11,6 +11,8 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 
 # Orcs
 
+[[images/family.png]]
+
 ## Starting seven
 
 * [[Mahgell]] (Miner, Bowsnaga)
