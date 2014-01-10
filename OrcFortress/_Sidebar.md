@@ -10,3 +10,5 @@
 * [[Index of Items]]
 * [[Tips and Tricks]]
 * [[Credits]]
+
+[[_TOC_]]
