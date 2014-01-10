@@ -1,9 +1,9 @@
 Welcome to the masterwork-dwarf-fortress studded with patches wiki! Be bold with your edits here!
 
-= Manuals =
+## Manuals
 
-* [[Orc Fortress|Orc Fortress/index.md]]
+* [[Orc Fortress|https://github.com/pjf/orc-fortress-wiki/wiki]]
 
-= Let's Play =
+## Let's Play
 
 * [[UnholinessSparked]], Let's Play Orc Fortress.
