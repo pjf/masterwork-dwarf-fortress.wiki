@@ -1,0 +1,42 @@
+## Getting Started
+
+1. [Set up git](https://help.github.com/articles/set-up-git)
+2. [Fork this repo](https://github.com/pjf/masterwork-dwarf-fortress/fork) and then clone it to your local machine.
+3. Make your changes.
+4. Commit them (`git add` the files that have changed, `git commit` them, and then `git push` them back to github).
+5. Submit a [pull request](https://github.com/pjf/masterwork-dwarf-fortress/compare/), or point me to your changes [on the forum](http://www.bay12forums.com/smf/index.php?topic=133174.0)
+6. Celebrate, because you're awesome!
+
+If you're an advanced git user, you're encouraged to use feature
+branches if you're going to be making a lot of related changes. Likewise
+we suggest you make your changes based upon gold, or a feature branch
+your changes depend upon (like `dfhack_r4`), as the beta branch is
+really just an amalgam of features, rather than a proper development
+branch in and of itself.
+
+If you're still new to git, don't worry about the preceeding paragraph.
+Just do what feels best; git makes it easy to apply patches to the
+right place. However we do encourage you to commit early and often;
+little commits each making a set of related changes are easier to manage
+than larger commits which may involve changing different features.
+
+## Playing in your repository
+
+If you wish to play Masterwork in the same repository as you do development, it's best to have a dedicated play branch:
+
+```
+$ git checkout gold             # Or beta, or wherever you wish to branch from.
+$ git checkout --track -b play  # Here's our local branch we wish to play on.
+
+# Edit/move/whatever your customisations. I usually run the Settings
+# GUI at this point, adjust worldgen params, etc.
+
+$ git add -A .                  # Mark all our changes for inclusion.
+$ git commit                    # Commit your local customisations.
+```
+
+You then have a gold branch which is identical to your gold branch on github, which can be used for development.  You also have a `play` branch that has your customisations, and which is tracking your local gold branch. The play branch is local; it won't get uploaded to github, and exists only on your machine.
+
+You can `git pull` on your play branch to merge from your master branch. If there are conflicts, you can always use `git checkout -- data/init` to choose to use your existing files, and then `git commit` to mark the changes as resolved. This gives you a chance to review conflicts first.
+
+Alternatively, `git pull -s ours` on the play branch will tell git to automatically favour our revisions when conflicts exist, and it's pretty darn awesome. You might be able to use `git config branch.play.mergeoptions -sours` to do this automatically for the play branch, but I haven't actually tested that. If that works, then it pretty much solves all our play-config options.
