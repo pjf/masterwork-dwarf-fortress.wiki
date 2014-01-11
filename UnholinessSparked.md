@@ -28,7 +28,7 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 * [[Talthra]] (MuDD, spearorc)
 * [[Jaxy]] (Jaxy15, Bowsnaga)
 * [[Gief]] (Vabalokis, swordorc)
-* (Urb, Lumberjack and woodcrafter)
+* [[Fustigation]] (Lumberjack and woodcrafter)
 
 ## Autumn, 101
 
