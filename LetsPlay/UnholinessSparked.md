@@ -20,32 +20,30 @@ Here's an index of all the story entries posted to date, in order. Enjoy!
 You can explore a more up-to-date family tree by [[downloading the tree in GEDCOM format|files/UnholinessSparked.ged]]
 and using a tool such as [gramps](http://gramps-project.org/) (free and cross-platform) to explore it.
 
-## Starting seven
+## Population
 
-* [[Mahgell]] (Miner, Bowsnaga)
-* [[Theog]] (Theosophocles, Hunter/Spearorc)
-* [[CptCrunchy]] (Scribe, Bowsnaga)
-* [[Vyctryx]] (Warchief, Olog)
-* [[Tarkuul]] (someone12345, Tribal Crafter, snaga)
-* [[Tarrlox]] (McTeellox, Leader and Dreamwalker)
-* [[SageEthereal]] (Doctor, Dreamwalker)
+<!-- Try to keep this table pretty if you can, but don't stress too much. -->
 
-## Summer, 101:
-
-* [[Talthra]] (MuDD, spearorc)
-* [[Jaxy]] (Jaxy15, Bowsnaga)
-* [[Gief]] (Vabalokis, swordorc)
-* [[Fustigation]] (Lumberjack and woodcrafter)
-
-## Autumn, 101
-
-* [[GnarFengYur]] "Immoralwood" (Uruk and carpenter)
-* [[Oldark]] (Drill Sargent)
-* [[LonelyZeus]] (Dreamwalker)
-* [[Hostergaard]] (Swordorc)
-* [[Kamikaze]] (神風1231, Axeorc, Animal trainer)
-* (Malatug, outdoors-snaga: knife, bow, trapper, etc)
-* (Uduruk, tradeorc)
+ Wave    | Name                  | Craft                  | Military Role         | Notes 
+---------|-----------------------|------------------------|-----------------------|-------
+ Spr 101 | [[Mahgell]]           | Miner                  | Bowsnaga              |       
+ Spr 101 | [[Theog]]             |  ???                   | Elite SpearOrc        | Theosophocles 
+ Spr 101 | [[CptCrunchy]]        | Scribe                 | Bowsnaga              | 
+ Spr 101 | [[VycTryx]]           | Gemcrafter             | Warchief, Olog        |
+ Spr 101 | [[Tarkuul]]           | Tribal Crafter         | Snaga Reservist       | Someone12345 
+ Spr 101 | [[Tarrlox]]           | Leader                 | Dreamwalker Reservist | McTeellox
+ Spr 101 | [[SageEthereal]]      | Shaman                 | Dreamwalker Reservist | 
+ Sum 101 | [[Talthra]]           | ???                    | SpearOrc              | MuDD
+ Sum 101 | [[Jaxy15]]            | ???                    | BowSnaga              | 
+ Sum 101 | [[Gief]]              | ???                    | Elite SwordOrc        | Vabalokis 
+ Sum 101 | [[Fustigation]]       | Lumberjack/Woodcrafter | ??? Orc               | 
+ Aut 101 | [[GnarFengYur]]       | Carpenter              | Elite AxeUruk         | "Immoralwood"
+ Aut 101 | [[Oldark]]            | ???                    | Orc Drill Sargent     | 
+ Aut 101 | [[LonelyZeus]]        | Shaman                 | Dreamwalker reservist | 
+ Aut 101 | [[Hostergaard]]       | ???                    | ???                   | Promising SwordOrc 
+ Aut 101 | [[Kamikaze]]          | Animal Trainer         | Elite AxeOrc          | 
+ Aut 101 | (Available - Malatug) | ???                    | ???                   | Promising OutdoorsSnaga 
+ Aut 101 | (Available - Uduruk)  | ???                    | ???                   | Potential TradeOrc      
 
 # Waitlist
 
