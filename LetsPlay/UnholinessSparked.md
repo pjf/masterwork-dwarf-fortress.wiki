@@ -47,6 +47,15 @@ and using a tool such as [gramps](http://gramps-project.org/) (free and cross-pl
 
 The *Sp* column denotes spouse. 'v' is the orc below, '^' is the orc above.
 
+# Squads
+
+* The Incestuous Fires (Vyctryx, elite hand-to-hand)
+* The Hairy Poisons (CptCrunchy, ranged)
+* The Kisses of Corruption (Tarrlox, reservists)
+* The Wooded Hateful-Ruthlessness (Oldark, boot camp)
+
+At this time, Orcs move from the *Wooded Hateful-Ruthlessness* to *The Incestuous Fires* when enough equipment becomes available to provide a reasonable chance of survival.
+
 # Waitlist
 
 * Mosey (ThePirate, Raider)
