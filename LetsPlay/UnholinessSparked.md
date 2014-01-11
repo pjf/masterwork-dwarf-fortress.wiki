@@ -29,7 +29,7 @@ and using a tool such as [gramps](http://gramps-project.org/) (free and cross-pl
  Spr 101 | [[Mahgell]]           | Miner                  | Bowsnaga              |       
  Spr 101 | [[Theog]]             |  ???                   | Elite SpearOrc        | Theosophocles 
  Spr 101 | [[CptCrunchy]]        | Scribe                 | Bowsnaga              | 
- Spr 101 | [[VycTryx]]           | Gemcrafter             | Warchief, Olog        |
+ Spr 101 | [[Vyctryx]]           | Gemcrafter             | Warchief, Olog        |
  Spr 101 | [[Tarkuul]]           | Tribal Crafter         | Snaga Reservist       | Someone12345 
  Spr 101 | [[Tarrlox]]           | Leader                 | Dreamwalker Reservist | McTeellox
  Spr 101 | [[SageEthereal]]      | Shaman                 | Dreamwalker Reservist | 
