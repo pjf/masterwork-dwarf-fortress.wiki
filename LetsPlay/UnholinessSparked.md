@@ -40,7 +40,7 @@ and using a tool such as [gramps](http://gramps-project.org/) (free and cross-pl
 ## Autumn, 101
 
 * [[GnarFengYur]] "Immoralwood" (Uruk and carpenter)
-* (Agrat, FarmOrc)
+* [[Oldark]] (Drill Sargent)
 * [[LonelyZeus]] (Dreamwalker)
 * [[Hostergaard]] (Swordorc)
 * [[Kamikaze]] (神風1231, Axeorc, Animal trainer)
