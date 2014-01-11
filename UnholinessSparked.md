@@ -8,6 +8,7 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 * [A matter of trade](http://www.bay12forums.com/smf/index.php?topic=135244.msg4890654#msg4890654)
 * [The fickleness of Warlocks](http://www.bay12forums.com/smf/index.php?topic=135244.msg4892988#msg4892988)
 * [A family reunion](http://www.bay12forums.com/smf/index.php?topic=135244.msg4893212#msg4893212)
+* [A place to settle](http://www.bay12forums.com/smf/index.php?topic=135244.msg4905136#msg4905136)
 
 # Orcs
 
