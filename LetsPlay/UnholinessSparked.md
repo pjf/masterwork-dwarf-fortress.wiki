@@ -32,7 +32,7 @@ and using a tool such as [gramps](http://gramps-project.org/) (free and cross-pl
  Spr 101 | [[Vyctryx]]           | Gemcrafter             | Warchief, Olog        | -  |
  Spr 101 | [[Tarkuul]]           | *Tribal Crafter*       | Snaga Reservist       | -  | Someone12345 
  Spr 101 | [[Tarrlox]]           | CraftOrc (bone)        | Dreamwalker Reservist | -  | Leader, McTeellox
- Spr 101 | [[SageEthereal]]      | Shaman                 | Dreamwalker Reservist | -  |
+ Spr 101 | [[SageEthereal]]      | Doctor                 | Dreamwalker Reservist | -  | Shaman
  Sum 101 | [[Talthra]]           | Bonecarver             | SpearOrc              | v  | MuDD
  Sum 101 | [[Gief]]              | ???                    | Elite SwordOrc        | ^  | Vabalokis 
  Sum 101 | [[Jaxy15]]            | Leatherworker          | BowSnaga              | v  | 
