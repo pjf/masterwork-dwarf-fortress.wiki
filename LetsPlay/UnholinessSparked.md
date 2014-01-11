@@ -16,7 +16,7 @@ Here's an index of all the story entries posted to date, in order. Enjoy!
 
 [[images/family.png]]
 
-You can explore a more up-to-date family tree by [[downloading the tree in GEDCOM format|UnholinessSparked.ged]]
+You can explore a more up-to-date family tree by [[downloading the tree in GEDCOM format|files/UnholinessSparked.ged]]
 and using a tool such as [gramps](http://gramps-project.org/) (free and cross-platform) to explore it.
 
 ## Starting seven
