@@ -42,7 +42,7 @@ and using a tool such as [gramps](http://gramps-project.org/) (free and cross-pl
  Aut 101 | [[LonelyZeus]]        | ???                    | Dreamwalker reservist | v  | Shaman
  Aut 101 | [[Hostergaard]]       | ???                    | ???                   | ^  | Promising SwordOrc 
  Aut 101 | [[Kamikaze]]          | Animal Trainer         | Elite AxeOrc          | v  |
- Aut 101 | (Available - Uduruk)  | ???                    | ???                   | ^  | Potential TradeOrc
+ Aut 101 | (Available - Uduruk)  | Miner / ???            | ???                   | ^  | Potential TradeOrc
  Aut 101 | [[GnarFengYur]]       | Carpenter              | Elite AxeUruk         | -  | "Immoralwood"
 
 The *Sp* column denotes spouse. 'v' is the orc below, '^' is the orc above.
