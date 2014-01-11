@@ -11,6 +11,7 @@ Here's an index of all the story entries posted to date, in order. Enjoy!
 * [The fickleness of Warlocks](http://www.bay12forums.com/smf/index.php?topic=135244.msg4892988#msg4892988)
 * [A family reunion](http://www.bay12forums.com/smf/index.php?topic=135244.msg4893212#msg4893212)
 * [A place to settle](http://www.bay12forums.com/smf/index.php?topic=135244.msg4905136#msg4905136)
+* [A quiet trade, and an unexpected discovery](http://www.bay12forums.com/smf/index.php?topic=135244.msg4905714#msg4905714)
 
 # Orcs
 
