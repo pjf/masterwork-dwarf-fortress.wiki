@@ -35,7 +35,7 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 * [[GnarFengYur]] "Immoralwood" (Uruk and carpenter)
 * (Agrat, FarmOrc)
 * [[LonelyZeus]] (Dreamwalker)
-* (Gluuk, Swordorc)
+* [[Hostergaard]] (Swordorc)
 * [[Kamikaze]] (神風1231, Axeorc, Animal trainer)
 * (Malatug, outdoors-snaga: knife, bow, trapper, etc)
 * (Uduruk, tradeorc)
@@ -43,7 +43,6 @@ You should feel free to edit this page *however you like*.  Add new pages, and b
 # Waitlist
 
 * Mosey (ThePirate, Raider)
-* Hostergaard (any)
 
 # Enemies
 
