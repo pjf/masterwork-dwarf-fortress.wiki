@@ -24,26 +24,28 @@ and using a tool such as [gramps](http://gramps-project.org/) (free and cross-pl
 
 <!-- Try to keep this table pretty if you can, but don't stress too much. -->
 
- Wave    | Name                  | Craft                  | Military Role         | Notes 
----------|-----------------------|------------------------|-----------------------|-------
- Spr 101 | [[Mahgell]]           | Miner / Bonecarver     | Bowsnaga              |       
- Spr 101 | [[Theog]]             | Carpenter              | Elite SpearOrc        | Theosophocles 
- Spr 101 | [[CptCrunchy]]        | Scribe                 | Bowsnaga              | 
- Spr 101 | [[Vyctryx]]           | Gemcrafter             | Warchief, Olog        |
- Spr 101 | [[Tarkuul]]           | *Tribal Crafter*       | Snaga Reservist       | Someone12345 
- Spr 101 | [[Tarrlox]]           | CraftOrc (bone)        | Dreamwalker Reservist | Leader, McTeellox
- Spr 101 | [[SageEthereal]]      | Shaman                 | Dreamwalker Reservist | 
- Sum 101 | [[Talthra]]           | Bonecarver             | SpearOrc              | MuDD
- Sum 101 | [[Jaxy15]]            | Leatherworker          | BowSnaga              | 
- Sum 101 | [[Gief]]              | ???                    | Elite SwordOrc        | Vabalokis 
- Sum 101 | [[Fustigation]]       | Lumberjack/??          | ??? Orc               | Promising woodcarver
- Aut 101 | [[GnarFengYur]]       | Carpenter              | Elite AxeUruk         | "Immoralwood"
- Aut 101 | [[Oldark]]            | ???                    | Orc Drill Sargent     | 
- Aut 101 | [[LonelyZeus]]        | ???                    | Dreamwalker reservist | Shaman
- Aut 101 | [[Hostergaard]]       | ???                    | ???                   | Promising SwordOrc 
- Aut 101 | [[Kamikaze]]          | Animal Trainer         | Elite AxeOrc          | 
- Aut 101 | (Available - Malatug) | Fletcher               | ???                   | Promising OutdoorsSnaga 
- Aut 101 | (Available - Uduruk)  | ???                    | ???                   | Potential TradeOrc
+ Wave    | Name                  | Craft                  | Military Role         | Sp | Notes 
+---------|-----------------------|------------------------|-----------------------|----|------
+ Spr 101 | [[Mahgell]]           | Miner / Bonecarver     | Bowsnaga              | -  |
+ Spr 101 | [[Theog]]             | Carpenter              | Elite SpearOrc        | -  | Theosophocles 
+ Spr 101 | [[CptCrunchy]]        | Scribe                 | Bowsnaga              | -  |
+ Spr 101 | [[Vyctryx]]           | Gemcrafter             | Warchief, Olog        | -  |
+ Spr 101 | [[Tarkuul]]           | *Tribal Crafter*       | Snaga Reservist       | -  | Someone12345 
+ Spr 101 | [[Tarrlox]]           | CraftOrc (bone)        | Dreamwalker Reservist | -  | Leader, McTeellox
+ Spr 101 | [[SageEthereal]]      | Shaman                 | Dreamwalker Reservist | -  |
+ Sum 101 | [[Talthra]]           | Bonecarver             | SpearOrc              | v  | MuDD
+ Sum 101 | [[Gief]]              | ???                    | Elite SwordOrc        | ^  | Vabalokis 
+ Sum 101 | [[Jaxy15]]            | Leatherworker          | BowSnaga              | v  | 
+ Sum 101 | [[Fustigation]]       | Lumberjack/??          | ??? Orc               | ^  | Promising woodcarver
+ Aut 101 | [[Oldark]]            | ???                    | Orc Drill Sargent     | v  |
+ Aut 101 | (Available - Malatug) | Fletcher               | ???                   | ^  | Promising OutdoorsSnaga 
+ Aut 101 | [[LonelyZeus]]        | ???                    | Dreamwalker reservist | v  | Shaman
+ Aut 101 | [[Hostergaard]]       | ???                    | ???                   | ^  | Promising SwordOrc 
+ Aut 101 | [[Kamikaze]]          | Animal Trainer         | Elite AxeOrc          | v  |
+ Aut 101 | (Available - Uduruk)  | ???                    | ???                   | ^  | Potential TradeOrc
+ Aut 101 | [[GnarFengYur]]       | Carpenter              | Elite AxeUruk         | -  | "Immoralwood"
+
+The *Sp* column denotes spouse. 'v' is the orc below, '^' is the orc above.
 
 # Waitlist
 
