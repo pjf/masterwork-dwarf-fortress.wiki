@@ -38,7 +38,7 @@ and using a tool such as [gramps](http://gramps-project.org/) (free and cross-pl
  Sum 101 | [[Jaxy15]]            | Leatherworker          | BowSnaga              | v  | 
  Sum 101 | [[Fustigation]]       | Lumberjack/??          | ??? Orc               | ^  | Promising woodcarver
  Aut 101 | [[Oldark]]            | ???                    | Orc Drill Sargent     | v  |
- Aut 101 | (Available - Malatug) | Fletcher               | ???                   | ^  | Promising OutdoorsSnaga 
+ Aut 101 | [[Addie]]             | Fletcher               | ???                   | ^  | Promising OutdoorsSnaga 
  Aut 101 | [[LonelyZeus]]        | ???                    | Dreamwalker reservist | v  | Shaman
  Aut 101 | [[Hostergaard]]       | ???                    | ???                   | ^  | Promising SwordOrc 
  Aut 101 | [[Kamikaze]]          | Animal Trainer         | Elite AxeOrc          | v  |
