@@ -3,9 +3,9 @@
 2 VERS 3.4.0-1
 2 NAME Gramps
 1 DATE 11 JAN 2014
-2 TIME 14:30:33
+2 TIME 19:56:18
 1 SUBM @SUBM@
-1 FILE /tmp/UnholinessSparked.ged
+1 FILE /home/pjf/cvs/masterwork-dwarf-fortress.wiki/LetsPlay/files/UnholinessSparked.ged
 1 COPR Copyright (c) 2014 .
 1 GEDC
 2 VERS 5.5
@@ -92,9 +92,9 @@
 2 DATE 11 JAN 2014
 3 TIME 13:33:03
 0 @I0010@ INDI
-1 NAME PowerProfanity /Agrat/
+1 NAME PowerProfanity /Oldark/
 2 GIVN PowerProfanity
-2 SURN Agrat
+2 SURN Oldark
 1 NAME Agrat //
 2 GIVN Agrat
 1 SEX M
@@ -104,11 +104,11 @@
 1 FAMS @F0003@
 1 CHAN
 2 DATE 11 JAN 2014
-3 TIME 13:32:54
+3 TIME 18:33:22
 0 @I0011@ INDI
-1 NAME MenacedCluster /Malatug/
+1 NAME MenacedCluster /Addie/
 2 GIVN MenacedCluster
-2 SURN Malatug
+2 SURN Addie
 1 SEX F
 1 FACT I0006
 2 TYPE Merged Gramps ID
@@ -116,7 +116,7 @@
 1 FAMS @F0003@
 1 CHAN
 2 DATE 11 JAN 2014
-3 TIME 13:32:58
+3 TIME 19:49:21
 0 @I0012@ INDI
 1 NAME TameWicked /Kamikaze/
 2 GIVN TameWicked
