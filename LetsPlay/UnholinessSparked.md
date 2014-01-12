@@ -36,7 +36,7 @@ and using a tool such as [gramps](http://gramps-project.org/) (free and cross-pl
  Spr 101 | [[SageEthereal]]      | Doctor                 | Dreamwalker Reservist | -  | Shaman
  Sum 101 | [[Talthra]]           | Bonecarver             | SpearOrc              | v  | MuDD
  Sum 101 | [[Gief]]              | ???                    | Elite SwordOrc        | ^  | Vabalokis 
- Sum 101 | [[Jaxy15]]            | Leatherworker          | BowSnaga              | v  | 
+ Sum 101 | [[Jaxy15]]            | Leatherworker          | BowSnaga              | v  | [Hero](http://www.bay12forums.com/smf/index.php?topic=135244.msg4906671#msg4906671)
  Sum 101 | [[Fustigation]]       | Lumberjack/??          | ??? Orc               | ^  | Promising woodcarver
  Aut 101 | [[Oldark]]            | ???                    | Orc Drill Sargent     | v  |
  Aut 101 | [[Addie]]             | Fletcher               | ???                   | ^  | Promising OutdoorsSnaga 
