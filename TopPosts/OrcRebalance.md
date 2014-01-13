@@ -13,7 +13,7 @@ I'm delighted to say that a **beta is available for testing**! If you find bugs,
 
 I've been doing a lot of thinking about the orcish tech tree. Right now, for me at least, orcs don't quite feel right. I seem to be doing a lot of farming, raids don't come with much risk, and the corpses of my foes are mostly getting burnt.
 
-I'd like to change that. I would like orcs to not only be oriented around combat, but [i]require[/i] combat and conquest to advance.
+I'd like to change that. I would like orcs to not only be oriented around combat, but *require* combat and conquest to advance.
 
 To achieve this, we'd need to re-work the Orcish tech-tree.
 
