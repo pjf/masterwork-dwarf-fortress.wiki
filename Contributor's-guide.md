@@ -55,7 +55,7 @@ If you merge a branch by accident (it happens!) you can reset your branch to whe
 
 Once you've updated your local files, you can send those changes back to github with `git push`.
 
-## Hints for good commits
+### Hints for good commits
 
 * The first line of your commit message is treated as the title. It's what shown in github's logs, the [network graph](https://github.com/pjf/masterwork-dwarf-fortress/network), and in various reports. It should be a short, human-readable summary of what you've done.
 * The second line of a commit message (if it exists) is usually left blank for clarity.
