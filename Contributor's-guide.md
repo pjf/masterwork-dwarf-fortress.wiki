@@ -1,5 +1,3 @@
-<!-- --- title: Studded With Patches Contributor's Guide -->
-
 ## Reporting bugs
 
 Please report bugs in the
@@ -65,6 +63,24 @@ Once you've updated your local files, you can send those changes back to github 
 * Don't worry *too* much about the rule above. If needed, we can split large commits into smaller pieces, or combine smaller commits (eg: a change and a fixup of that change) into single commits, before integrating them into the main tree.
 * Use your own judgement, the guidelines are guidelines, not hard rules.
 * Git makes it easy to undo changes, so **be bold with your commits**.
+
+### Advanced: Keeping things really clean
+
+Sometimes you'll find the local repository has differed from the upstream repository. This may be because your commits have been split or merged for their inclusion upstream. If you want to reset your local repo so your gold branch is the same as if you'd made a fresh clone, you can do so:
+
+    git fetch pjf                   # Make sure you have all the remote changes
+    git branch -m gold old_gold     # Relabel your 'gold' branch as 'old_gold'
+    git checkout -b gold pjf/gold   # Form a new 'gold' branch based on pjf/gold
+
+If all looks good, you can force your branch on github to update with:
+
+    git push --force origin gold
+
+If you're absolutely sure, you can delete your old branch with:
+
+    git branch -D old_gold
+
+However it's safe to leave your branch around, in case you discover later that you need something from it.
 
 ## Playing in your repository
 
