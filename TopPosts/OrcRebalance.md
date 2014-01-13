@@ -102,3 +102,7 @@ Unfortunately, Smake (the original Orc Fortress modder) has not been seen in man
 * [Orcs: Blacksmoke furnaces now require ironbone rather than iron to build. (McTeellox)](https://github.com/pjf/masterwork-dwarf-fortress/commit/7096565)
 
 [/spoiler]
+
+---
+
+This top-post is generated automatically!  You can [edit it in markdown format](https://github.com/pjf/masterwork-dwarf-fortress/wiki/OrcRebalance) if you think it's missing something.  **Be bold** with your edits, they're easy to undo!
