@@ -76,6 +76,8 @@ If all looks good, you can force your branch on github to update with:
 
     git push --force origin gold
 
+The `--force` option is necessary because your new branch is no longer a strict continuation of your old branch, and if anyone else had based *their* changes off your branch, then they might be very surprised.
+
 If you're absolutely sure, you can delete your old branch with:
 
     git branch -D old_gold
