@@ -55,6 +55,17 @@ If you merge a branch by accident (it happens!) you can reset your branch to whe
 
 Once you've updated your local files, you can send those changes back to github with `git push`.
 
+## Hints for good commits
+
+* The first line of your commit message is treated as the title. It's what shown in github's logs, the [network graph](https://github.com/pjf/masterwork-dwarf-fortress/network), and in various reports. It should be a short, human-readable summary of what you've done.
+* The second line of a commit message (if it exists) is usually left blank for clarity.
+* The remaining lines of your commit message form the body. This should contain a more detailed description of work if required.
+* You can reference issues in the [issues tracker](https://github.com/pjf/masterwork-dwarf-fortress/issues) by a hash-sign followed by a number. Github will auto-link them. Eg: #53 or #98.
+* Commits in git are discrete changes that address a single bug or feature, and either a whole commit is applied, or none of it is. If you're fixing lots of bugs, or adding lots of features, it's best to have a separate commit for each one. This makes them easy to track, and also easy to back-out if something goes wrong.
+* Don't worry *too* much about the rule above. If needed, we can split large commits into smaller pieces, or combine smaller commits (eg: a change and a fixup of that change) into single commits, before integrating them into the main tree.
+* Use your own judgement, the guidelines are guidelines, not hard rules.
+* Git makes it easy to undo changes, so **be bold with your commits**.
+
 ## Playing in your repository
 
 If you wish to play Masterwork in the same repository as you do development, it's best to have a dedicated play branch:
