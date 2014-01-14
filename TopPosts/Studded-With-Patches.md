@@ -1,6 +1,6 @@
 ### What is this?
 
-**«☼Masterwork-DF - Studded With Patches☼» (MWDF-SWP)** is an **unofficial** development branch of Meph's amazing Masterwork Dwarf Fortress, with patches and experimental features applied. It's *not* intended to replace the official Masterwork releases, and due to the developmental nature of the project, it may actually contain *more* bugs than the official releases. However the project goal is to provide the community with faster access to Masterwork bugfixes with minimal friction.
+**«\*Masterwork-DF - Studded With Patches\*» (MWDF-SWP)** is an **unofficial** development branch of Meph's amazing Masterwork Dwarf Fortress, with patches and experimental features applied. It's *not* intended to replace the official Masterwork releases, and due to the developmental nature of the project, it may actually contain *more* bugs than the official releases. However the project goal is to provide the community with faster access to Masterwork bugfixes with minimal friction.
 
 ### How does it differ from official Masterwork DF?
 
@@ -9,7 +9,9 @@ MWDF-SWP contains bugfixes, software upgrades, and experimental features that ar
 Changes since Masterwork 4g include:
 
 [spoiler]
+
 **Latest changes (against 4g)**
+
 * Falconne's DFHack plug-ins are all at the most recent version.
 * [Update showunitsyndromes.rb (warmist)](https://github.com/pjf/masterwork-dwarf-fortress/commit/85069d2)
 * [Removed obsolete utilities. (Splinterz)](https://github.com/pjf/masterwork-dwarf-fortress/commit/beed811)
@@ -227,21 +229,21 @@ The distribution is updated whenever I apply a patch. There are two downloads I 
 * The **[gold release](https://github.com/pjf/masterwork-dwarf-fortress/archive/gold.zip)** contains all bugfixes and improvements which are considered stable. It is always based upon the most recently release of Masterwork Dwarf Fortress.
 * The **[beta release](https://github.com/pjf/masterwork-dwarf-fortress/archive/beta.zip) (recommended)** is the same as the gold release, but with additional changes which are not yet considered completely stable. Things don't get placed into beta until we're pretty sure they work, so it's recommended for most users, but occasionally things will still be a bit rough around the edges.
 
-
 Both downloads are based on **the latest release of Masterwork**, and both include an updated release of Dwarf Therapist.
 
 There's also a release for the very, very brave, but if it's broken, you can't complain. ;)
 
 [spoiler]
+
 * **The [alpha release](https://github.com/pjf/masterwork-dwarf-fortress/archive/alpha.zip) is the same as the beta release, but also includes *experimental features and bugfixes*. Things here may be completely broken, but you're welcome to try it if you like.
 * [alpha release (patches only)](https://dl.dropboxusercontent.com/u/9702672/MWDF/MWDF-patch-alpha.zip)
 
 [/spoiler]
 
 If you already have the latest release of Dwarf Fortress, you can download patch files which *should* update your distributions to the Studded With Patches versions of the files. These are automatically generated, and are not guaranteed to work. If in doubt, use the zips above.
+
 * [gold release (patches only)](https://dl.dropboxusercontent.com/u/9702672/MWDF/MWDF-patch-gold.zip)
 * [beta release (patches only)](https://dl.dropboxusercontent.com/u/9702672/MWDF/MWDF-patch-beta.zip)
-
 
 ### Contributing
 
@@ -259,3 +261,6 @@ Thanks to Splinterz, for the new settings manager!
 Thanks to Falconne, for all the updated DFHack plug-ins!
 And a big thank you goes to *you*, for testing and contributing!
 
+---
+
+This top-post is generated automatically!  You can [edit it in markdown format](https://github.com/pjf/masterwork-dwarf-fortress/wiki/Studded-With-Patches) if you think it's missing something.  **Be bold** with your edits, they're easy to undo!
