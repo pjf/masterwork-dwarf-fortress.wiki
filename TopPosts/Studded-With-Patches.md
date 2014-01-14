@@ -1,6 +1,6 @@
 ### What is this?
 
-**<<\*Masterwork-DF - Studded With Patches\*>> (MWDF-SWP)** is an **unofficial** development branch of Meph's amazing Masterwork Dwarf Fortress, with patches and experimental features applied. It's *not* intended to replace the official Masterwork releases, and due to the developmental nature of the project, it may actually contain *more* bugs than the official releases. However the project goal is to provide the community with faster access to Masterwork bugfixes with minimal friction.
+**Masterwork-DF - Studded With Patches (MWDF-SWP)** is an **unofficial** development branch of Meph's amazing Masterwork Dwarf Fortress, with patches and experimental features applied. It's *not* intended to replace the official Masterwork releases, and due to the developmental nature of the project, it may actually contain *more* bugs than the official releases. However the project goal is to provide the community with faster access to Masterwork bugfixes with minimal friction.
 
 ### How does it differ from official Masterwork DF?
 
