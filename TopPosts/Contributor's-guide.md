@@ -104,3 +104,7 @@ You then have a gold branch which is identical to your gold branch on github, wh
 You can `git pull` on your play branch to merge from your master branch. If there are conflicts, you can always use `git checkout -- data/init` to choose to use your existing files, and then `git commit` to mark the changes as resolved. This gives you a chance to review conflicts first.
 
 Alternatively, `git pull -s ours` on the play branch will tell git to automatically favour our revisions when conflicts exist, and it's pretty darn awesome. You might be able to use `git config branch.play.mergeoptions -sours` to do this automatically for the play branch, but I haven't actually tested that. If that works, then it pretty much solves all our play-config options.
+
+---
+
+This top-post is generated automatically!  You can [edit it in markdown format](https://github.com/pjf/masterwork-dwarf-fortress/wiki/Contributor's-guide) if you think it's missing something.  **Be bold** with your edits, they're easy to undo!
