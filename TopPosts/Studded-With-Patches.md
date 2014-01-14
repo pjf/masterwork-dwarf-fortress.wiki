@@ -226,6 +226,7 @@ Finally, all the changes ever made are:
 ### Downloading
 
 The distribution is updated whenever I apply a patch. There are two downloads I recommend you chose from:
+
 * The **[gold release](https://github.com/pjf/masterwork-dwarf-fortress/archive/gold.zip)** contains all bugfixes and improvements which are considered stable. It is always based upon the most recently release of Masterwork Dwarf Fortress.
 * The **[beta release](https://github.com/pjf/masterwork-dwarf-fortress/archive/beta.zip) (recommended)** is the same as the gold release, but with additional changes which are not yet considered completely stable. Things don't get placed into beta until we're pretty sure they work, so it's recommended for most users, but occasionally things will still be a bit rough around the edges.
 
