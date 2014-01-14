@@ -1,8 +1,8 @@
-## What is this?
+### What is this?
 
 **«☼Masterwork-DF - Studded With Patches☼» (MWDF-SWP)** is an **unofficial** development branch of Meph's amazing Masterwork Dwarf Fortress, with patches and experimental features applied. It's *not* intended to replace the official Masterwork releases, and due to the developmental nature of the project, it may actually contain *more* bugs than the official releases. However the project goal is to provide the community with faster access to Masterwork bugfixes with minimal friction.
 
-## How does it differ from official Masterwork DF?
+### How does it differ from official Masterwork DF?
 
 MWDF-SWP contains bugfixes, software upgrades, and experimental features that are not yet in the official Masterwork release. The definitive list can be seen in [the commit logs](https://github.com/pjf/masterwork-dwarf-fortress/commits/unified), which show changes are they are made. Note that some changes in that list are to developer tools, and won't be visible to end-users.  MWDF-SWP has been the basis of official Masterwork releases, including 4e and 4f
 
@@ -221,7 +221,7 @@ Finally, all the changes ever made are:
 
 [/spoiler]
 
-## Downloading
+### Downloading
 
 The distribution is updated whenever I apply a patch. There are two downloads I recommend you chose from:
 * The **[gold release](https://github.com/pjf/masterwork-dwarf-fortress/archive/gold.zip)** contains all bugfixes and improvements which are considered stable. It is always based upon the most recently release of Masterwork Dwarf Fortress.
@@ -243,13 +243,13 @@ If you already have the latest release of Dwarf Fortress, you can download patch
 * [beta release (patches only)](https://dl.dropboxusercontent.com/u/9702672/MWDF/MWDF-patch-beta.zip)
 
 
-## Contributing
+### Contributing
 
 MWDF-SWP is **[hosted on github](https://github.com/pjf/masterwork-dwarf-fortress)**, so you'll want to [get yourself a github account](https://github.com/join), which only takes a few seconds.
 
 The **[SWP Contributor's Guide](https://github.com/pjf/masterwork-dwarf-fortress/wiki/Contributor's-guide)** is a wiki page which contains information on how to report bugs, contribute patches, and other useful information. If you feel it's missing something, then please add it.
 
-## Thanks
+### Thanks
 
 Super-thanks goes to Meph, and all the Masterwork contributors, for making such an amazing mod.
 Special thanks to Meph again, for giving me permission to publicly host a development branch to solicit bugfixes and improvements.
