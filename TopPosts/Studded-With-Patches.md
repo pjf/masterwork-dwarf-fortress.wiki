@@ -260,11 +260,7 @@ The branches in your fork won't automatically update from the branches in my for
 
 One of the best things is that provided you can use `commit` and `push`, I can pretty much do the rest from my end. I can see when you've pushed commits, merge them into my branches, and even send you `pull requests` which will merge my changes back into yours. So don't worry if any of the advanced commands seem hard at first, you can totally start with the basics.  Github also has a bootcamp which goes through the basics, and there are lots of tutorials on-line.  Don't be afraid to try things out, it's super-easy to undo things in git (that's what `git revert` does).
 
-Pull request
-on github, go to the main repository here: https://github.com/pjf/masterwork-dwarf-fortress/pulls
-
-and create a new pull request for your changes. use 'compare across forks' to compare the branch (gold) to your branch, and submit the pull request. 
-
+To make a pull request on github, go to the [main repository pull request page](https://github.com/pjf/masterwork-dwarf-fortress/pulls) and create a new request for your changes. Use 'compare across forks' to compare the branch (gold) to your branch, and submit the pull request. 
 
 ### Thanks
 
