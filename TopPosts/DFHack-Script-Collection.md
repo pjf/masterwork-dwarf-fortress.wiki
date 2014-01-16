@@ -2,19 +2,19 @@
 
 Here are a list of additional scripts for DFHack. Please add any you know about to this list:
 
-* **[Probability Syndrome](http://www.bay12forums.com/smf/index.php?topic=134774.0)** - Run AutoSyndrome commands which honour reaction probabilities.
 * **[announce.lua](http://www.bay12forums.com/smf/index.php?topic=128013.msg4919580#msg4919580)** - Print an announcement to the screen and the gamelog.
-* **[hackWish](https://gist.github.com/Putnam3145/8207480)** - Use a swanky GUI interface to create an item with any material and quality.
-* **[skillroll](https://gist.github.com/Putnam3145/7839350)** - Allows for skills to be considered when running Lua scripts. Probability Syndrome is probably better for most purposes.
-* **[teleport](https://gist.github.com/Putnam3145/7243759)** - Allows simple teleportation of unit to position. Position can be cursor or hardcoded.
-* **[take-slave](https://gist.github.com/Putnam3145/7035209)** - Like hire-guard, but with more transformation. Requires a SLAVE caste for currently played race.
-* **[shapechange](https://gist.github.com/Putnam3145/7021958)** - Allows willful polymorph into arbitrary creature with filtering by ID or size.
-* **[instant transmission](https://gist.github.com/Putnam3145/7021922)** - Allows teleportation to units in adventure mode by adventurer. Also gives power level readout.
 * **[force](https://gist.github.com/Putnam3145/7005776)** - Allows forcing of events. Some of them are iffy, some don't work at all. It's mostly functional.
-* **[moddableGods](https://gist.github.com/Putnam3145/7005768)** - Allows custom gods to be added as hist figures. They do nothing as of now. Might do something funny next version, but nobody knows what exactly.
-* **[projectileExpansion](https://gist.github.com/Putnam3145/7005764)** - Allows a lot of stuff related to projectiles, such as explosions, syndrome addition and script running-on-creatures.
+* **[hackWish](https://gist.github.com/Putnam3145/8207480)** - Use a swanky GUI interface to create an item with any material and quality.
+* **[instant transmission](https://gist.github.com/Putnam3145/7021922)** - Allows teleportation to units in adventure mode by adventurer. Also gives power level readout.
 * **[itemsyndrome](https://gist.github.com/Putnam3145/7005730)** - Allows items to impart syndromes when equipped.
+* **[moddableGods](https://gist.github.com/Putnam3145/7005768)** - Allows custom gods to be added as hist figures. They do nothing as of now. Might do something funny next version, but nobody knows what exactly.
+* **[Probability Syndrome](http://www.bay12forums.com/smf/index.php?topic=134774.0)** - Run AutoSyndrome commands which honour reaction probabilities.
+* **[projectileExpansion](https://gist.github.com/Putnam3145/7005764)** - Allows a lot of stuff related to projectiles, such as explosions, syndrome addition and script running-on-creatures.
 * **[rip-heart](https://gist.github.com/warmist/8450238)** - removes units heart for a better storage (usually kills in process)
+* **[shapechange](https://gist.github.com/Putnam3145/7021958)** - Allows willful polymorph into arbitrary creature with filtering by ID or size.
+* **[skillroll](https://gist.github.com/Putnam3145/7839350)** - Allows for skills to be considered when running Lua scripts. Probability Syndrome is probably better for most purposes.
+* **[take-slave](https://gist.github.com/Putnam3145/7035209)** - Like hire-guard, but with more transformation. Requires a SLAVE caste for currently played race.
+* **[teleport](https://gist.github.com/Putnam3145/7243759)** - Allows simple teleportation of unit to position. Position can be cursor or hardcoded.
 * **Your script goes here**
 
 ---
