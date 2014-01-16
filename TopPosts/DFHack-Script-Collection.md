@@ -15,6 +15,10 @@ Here are a list of additional scripts for DFHack. Please add any you know about 
 * **[skillroll](https://gist.github.com/Putnam3145/7839350)** - Allows for skills to be considered when running Lua scripts. Probability Syndrome is probably better for most purposes.
 * **[take-slave](https://gist.github.com/Putnam3145/7035209)** - Like hire-guard, but with more transformation. Requires a SLAVE caste for currently played race.
 * **[teleport](https://gist.github.com/Putnam3145/7243759)** - Allows simple teleportation of unit to position. Position can be cursor or hardcoded.
+* **[trainskill](https://gist.github.com/Devduweb/6409714)** - Raises the skill level of an unit.
+* **[fovcommand](https://gist.github.com/Devduweb/6350270)** - Executes a dfhack command on targets within the line of sight of an unit.
+* **[callsiege](https://gist.github.com/Devduweb/6323075)** - Causes a random siege, you can set a probability for this to happen.
+* **[naturalSkills](https://gist.github.com/Devduweb/6210329)** - Make sure creatures have their natural skills.
 * **Your script goes here**
 
 ---
