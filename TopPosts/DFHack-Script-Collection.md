@@ -3,6 +3,7 @@
 Here are a list of additional scripts for DFHack. Please add any you know about to this list:
 
 * **[announce.lua](http://www.bay12forums.com/smf/index.php?topic=128013.msg4919580#msg4919580)** - Print an announcement to the screen and the gamelog.
+* **[df-ai](https://github.com/jjyg/df-ai/)** - a script that plays alone in fortress mode.
 * **[force](https://gist.github.com/Putnam3145/7005776)** - Allows forcing of events. Some of them are iffy, some don't work at all. It's mostly functional.
 * **[hackWish](https://gist.github.com/Putnam3145/8207480)** - Use a swanky GUI interface to create an item with any material and quality.
 * **[instant transmission](https://gist.github.com/Putnam3145/7021922)** - Allows teleportation to units in adventure mode by adventurer. Also gives power level readout.
