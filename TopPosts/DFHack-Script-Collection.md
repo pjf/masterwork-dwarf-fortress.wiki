@@ -14,6 +14,7 @@ Here are a list of additional scripts for DFHack. Please add any you know about 
 * **[moddableGods](https://gist.github.com/Putnam3145/7005768)** - Allows custom gods to be added as hist figures. They do nothing as of now. Might do something funny next version, but nobody knows what exactly.
 * **[projectileExpansion](https://gist.github.com/Putnam3145/7005764)** - Allows a lot of stuff related to projectiles, such as explosions, syndrome addition and script running-on-creatures.
 * **[itemsyndrome](https://gist.github.com/Putnam3145/7005730)** - Allows items to impart syndromes when equipped.
+* **[rip-heart](https://gist.github.com/warmist/8450238)** - removes units heart for a better storage (usually kills in process)
 * **Your script goes here**
 
 ---
