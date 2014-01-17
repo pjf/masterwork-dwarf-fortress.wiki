@@ -20,6 +20,7 @@ Here are a list of additional scripts for DFHack. Please add any you know about 
 * **[fovcommand](https://gist.github.com/Devduweb/6350270)** - Executes a dfhack command on targets within the line of sight of an unit.
 * **[callsiege](https://gist.github.com/Devduweb/6323075)** - Causes a random siege, you can set a probability for this to happen.
 * **[naturalSkills](https://gist.github.com/Devduweb/6210329)** - Make sure creatures have their natural skills.
+* **[dwarves & points] (http://www.bay12forums.com/smf/index.php?topic=135506.msg4925005#msg4925005)** - Allows to pick any number of embark dwarves and points.
 * **Your script goes here**
 
 ---
