@@ -236,7 +236,7 @@ There's also a release for the very, very brave, but if it's broken, you can't c
 
 [spoiler]
 
-* **The [alpha release](https://github.com/pjf/masterwork-dwarf-fortress/archive/alpha.zip) is the same as the beta release, but also includes *experimental features and bugfixes*. Things here may be completely broken, but you're welcome to try it if you like.
+* **The [alpha release](https://github.com/pjf/masterwork-dwarf-fortress/archive/alpha.zip)** is the same as the beta release, but also includes *experimental features and bugfixes*. Things here may be completely broken, but you're welcome to try it if you like.
 * [alpha release (patches only)](https://dl.dropboxusercontent.com/u/9702672/MWDF/MWDF-patch-alpha.zip)
 
 [/spoiler]
@@ -251,16 +251,6 @@ If you already have the latest release of Dwarf Fortress, you can download patch
 MWDF-SWP is **[hosted on github](https://github.com/pjf/masterwork-dwarf-fortress)**, so you'll want to [get yourself a github account](https://github.com/join), which only takes a few seconds.
 
 The **[SWP Contributor's Guide](https://github.com/pjf/masterwork-dwarf-fortress/wiki/Contributor's-guide)** is a wiki page which contains information on how to report bugs, contribute patches, and other useful information. If you feel it's missing something, then please add it.
-
-Git makes it super-easy to switch between versions. `git checkout MWDF_4b` gives you the offical 4b release, likewise you can `git checkout MWDF_4c` (and 4d, and 4e, and 4f, and 4g).
-
-To see the last commit on your branch, you can `git show` or `git log`. I find that `git log --oneline --no-merges` is great for seeing history. And you can `git show ID` with any of the IDs (in the left column) to see what the changes are. However I personally find the network view on github to be most useful.
-
-The branches in your fork won't automatically update from the branches in my fork until you ask them to. You can use `git remote -v` to see what other repositories your git set-up knows about. If mine isn't there, you can add it with `git remote add pjf git@github.com:pjf/masterwork-dwarf-fortress.git`. You can then `git fetch pjf` to download everything from my repo (which should be pretty swift!) and `git merge pjf/master` or `git merge pjf/unified` to merge a remote branch into your own.  If you want you can get fancy and set up pull targets, but I don't quite have time to get into that here.
-
-One of the best things is that provided you can use `commit` and `push`, I can pretty much do the rest from my end. I can see when you've pushed commits, merge them into my branches, and even send you `pull requests` which will merge my changes back into yours. So don't worry if any of the advanced commands seem hard at first, you can totally start with the basics.  Github also has a bootcamp which goes through the basics, and there are lots of tutorials on-line.  Don't be afraid to try things out, it's super-easy to undo things in git (that's what `git revert` does).
-
-To make a pull request on github, go to the [main repository pull request page](https://github.com/pjf/masterwork-dwarf-fortress/pulls) and create a new request for your changes. Use 'compare across forks' to compare the branch (gold) to your branch, and submit the pull request. 
 
 ### Thanks
 
