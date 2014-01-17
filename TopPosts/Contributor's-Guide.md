@@ -26,6 +26,12 @@ right place. However we do encourage you to commit early and often;
 little commits each making a set of related changes are easier to manage
 than larger commits which may involve changing different features.
 
+### Switching between versions
+
+Git makes it super-easy to switch between versions. `git checkout MWDF_4b` gives you the offical 4b release, likewise you can `git checkout MWDF_4c` (and 4d, and 4e, and 4f, and 4g). You can see all tagged releases with `git tag -l`.
+
+To see the last commit on your branch, you can `git show` or `git log`. For a quick history, `git log --oneline --no-merges` is great. If wish you to inspect a specific change, then `git show ID` with any ID (in the left column) will display what the changes are. For many people, the [network view on github](https://github.com/pjf/masterwork-dwarf-fortress/network) is particularly useful.
+
 ### Keeping up to date
 
 By default, your local repository won't update when changes are made in the main SWP repository. It would be terrible if you were working on something and the files changed beneath you!
@@ -63,6 +69,10 @@ Once you've updated your local files, you can send those changes back to github 
 * Don't worry *too* much about the rule above. If needed, we can split large commits into smaller pieces, or combine smaller commits (eg: a change and a fixup of that change) into single commits, before integrating them into the main tree.
 * Use your own judgement, the guidelines are guidelines, not hard rules.
 * Git makes it easy to undo changes, so **be bold with your commits**.
+
+One of the best things is that provided you can use `commit` and `push`, then the project maintainer can do the rest. They can see when you've pushed commits, merge them into upstream branches, and even send you `pull requests` which will merge changes back into yours. So don't worry if any of the advanced commands seem hard at first, you can totally start with the basics.  Github also has a [bootcamp](https://help.github.com/categories/54/articles) which goes through the basics, and there are lots of tutorials on-line.  Don't be afraid to try things out, it's super-easy to undo things in git (that's what `git revert` does).
+
+To make a pull request on github, go to the [main repository pull request page](https://github.com/pjf/masterwork-dwarf-fortress/pulls) and create a new request for your changes. Use 'compare across forks' to compare the branch (gold) to your branch, and submit the pull request. 
 
 ### Advanced: Keeping things really clean
 
