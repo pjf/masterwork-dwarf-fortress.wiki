@@ -26,6 +26,7 @@ Here are a list of additional scripts for DFHack. Please add any you know about 
 * **[exile](https://gist.github.com/IndigoFenix/8543616)** - Sends units away into the wild. Options include fort members, pets, wild animals, invaders, merchants, and diplomats.
 * **[DFHack spells](http://www.bay12forums.com/smf/index.php?topic=135597.0)** - Set of scripts for more complex interaction based spells
 * **[spawn unit](https://gist.github.com/warmist/8563110)** - finally a central place for spawn unit script updates *
+
 ---
 
 This top-post is generated automatically!  You can [edit it in markdown format](https://github.com/pjf/masterwork-dwarf-fortress/wiki/DFHack-Script-Collection) if you think it's missing something.  **Be bold** with your edits, they're easy to undo!
