@@ -25,7 +25,8 @@ Here are a list of additional scripts for DFHack. Please add any you know about 
 * **[slam](https://gist.github.com/IndigoFenix/8543557)** - A simple script that slams a creature into the ground at a given velocity.  Can cause targets to explode at high enough values.
 * **[exile](https://gist.github.com/IndigoFenix/8543616)** - Sends units away into the wild. Options include fort members, pets, wild animals, invaders, merchants, and diplomats.
 * **[DFHack spells](http://www.bay12forums.com/smf/index.php?topic=135597.0)** - Set of scripts for more complex interaction based spells
-* **[spawn unit](https://gist.github.com/warmist/8563110)** - finally a central place for spawn unit script updates *
+* **[spawn unit](https://gist.github.com/warmist/8563110)** - finally a central place for spawn unit script updates 
+* **[heal unit](https://gist.github.com/warmist/8594614)** - heal units script, sometimes
 
 ---
 
