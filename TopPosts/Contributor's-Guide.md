@@ -1,8 +1,6 @@
 ## Reporting bugs
 
-Please report bugs in the
-[issues tracker](https://github.com/pjf/masterwork-dwarf-fortress/issues).
-Please try to be as specific as possible.
+Please report bugs in the [issues tracker](https://github.com/pjf/masterwork-dwarf-fortress/issues). Please try to be as specific as possible.
 
 ## Getting Started with SWP and git
 
