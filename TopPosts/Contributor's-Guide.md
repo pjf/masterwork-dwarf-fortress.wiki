@@ -37,7 +37,7 @@ By default, your local repository won't update when changes are made in the main
 Instead, you can choose when to integrate upstream files when it pleases you.  The first step is to configure a remote that points to the main SWP repository. This only needs be done once:
 
 ```
-$ git remote add pjf git@github.com:pjf/masterwork-dwarf-fortress.git
+$ git remote add pjf https://github.com/pjf/masterwork-dwarf-fortress/
 ```
 
 It's now possible to merge those changes into your own repo. Usually you'll want to merge your gold branch:
