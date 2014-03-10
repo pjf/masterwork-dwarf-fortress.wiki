@@ -2,7 +2,7 @@
 
 Here are a list of additional scripts for DFHack. Please add any you know about to this list:
 
-* **[announce.lua](http://www.bay12forums.com/smf/index.php?topic=128013.msg4919580#msg4919580)** - Print an announcement to the screen and the gamelog.
+* **[announce.lua](http://www.bay12forums.com/smf/index.php?topic=137011.msg5076999#msg5076999)** - Print an announcement to the screen and the gamelog.
 * **[df-ai](https://github.com/jjyg/df-ai/)** - a script that plays alone in fortress mode.
 * **[force](https://gist.github.com/Putnam3145/7005776)** - Allows forcing of events. Some of them are iffy, some don't work at all. It's mostly functional.
 * **[hackWish](https://gist.github.com/Putnam3145/8207480)** - Use a swanky GUI interface to create an item with any material and quality.
@@ -28,6 +28,8 @@ Here are a list of additional scripts for DFHack. Please add any you know about 
 * **[DFHack spells](http://www.bay12forums.com/smf/index.php?topic=135597.0)** - Set of scripts for more complex interaction based spells
 * **[spawn unit](https://gist.github.com/warmist/8563110)** - finally a central place for spawn unit script updates 
 * **[heal unit](https://gist.github.com/warmist/8594614)** - heal units script
+* **[rubble_fluids module](http://www.bay12forums.com/smf/index.php?topic=137011.msg5077002#msg5077002)** - Functions for easy fluid and minecart interaction from Lua code.
+* **[rubble_fluids command](http://www.bay12forums.com/smf/index.php?topic=137011.msg5077002#msg5077002)** - Test driver and autoSyndrome command for the rubble_fluids module.
 
 ---
 
