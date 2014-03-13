@@ -7,7 +7,7 @@
 
 ### How often does this get updated?
 
-Very often. You can see [the commit logs](https://github.com/pjf/masterwork-dwarf-fortress/commits/master) to see when the last changes were made, and what they are.
+Very often. You can see [the commit logs](https://github.com/pjf/masterwork-dwarf-fortress/commits/gold) to see when the last changes were made, and what they are.
 
 
 ### A new official release of Masterwork is out, but I want to use your patches! What do I do?
