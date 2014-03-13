@@ -4,7 +4,7 @@
 
 ### How does it differ from official Masterwork DF?
 
-MWDF-SWP contains bugfixes, software upgrades, and experimental features that are not yet in the official Masterwork release. The definitive list can be seen in [the commit logs](https://github.com/pjf/masterwork-dwarf-fortress/commits/unified), which show changes are they are made. Note that some changes in that list are to developer tools, and won't be visible to end-users.  MWDF-SWP has been the basis of official Masterwork releases, including 4e and 4f
+MWDF-SWP contains bugfixes, software upgrades, and experimental features that are not yet in the official Masterwork release. The definitive list can be seen in [the commit logs](https://github.com/pjf/masterwork-dwarf-fortress/commits/gold), which show changes are they are made. Note that some changes in that list are to developer tools, and won't be visible to end-users.  MWDF-SWP has been the basis of official Masterwork releases, including 4e and 4f
 
 Changes since Masterwork 4g include:
 
