@@ -33,6 +33,7 @@ Here are a list of additional scripts for DFHack. Please add any you know about 
 * **[whosout](http://www.bay12forums.com/smf/index.php?topic=136725.0)** - lists any dorfs who are not in any of the burrows passed as arguments.
 * **[show-cursed](http://www.bay12forums.com/smf/index.php?topic=136975.0)** - list assumed name of any cursed dorfs
 * **[show-dfhack-version](http://www.bay12forums.com/smf/index.php?topic=136749.0)** - outputs dfhack release to the console (put it in your dfhack.init)
+* **[show-speeds](http://www.bay12forums.com/smf/index.php?topic=136748.msg5045463#msg5045463)** - Shows current speed and encumbrance for each citizen.
 
 ---
 
