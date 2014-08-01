@@ -35,6 +35,7 @@ Here are a list of additional scripts for DFHack. Please add any you know about 
 * **[show-dfhack-version](http://www.bay12forums.com/smf/index.php?topic=136749.0)** - outputs dfhack release to the console (put it in your dfhack.init)
 * **[show-speeds](http://www.bay12forums.com/smf/index.php?topic=136748.msg5045463#msg5045463)** - Shows current speed and encumbrance for each citizen.
 * **[add-exp](https://gist.github.com/IndigoFenix/ee7fea7ff0512146d206)** - Adds a set amount of experience in a particular skill to a particular unit, and levels them up accordingly.
+* **[timestream](https://gist.github.com/IndigoFenix/cf358b8c994caa0f93d5)** - Multiplies the speed of calendar time by the specified value.
 
 ---
 
